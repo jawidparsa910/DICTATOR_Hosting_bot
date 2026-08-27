@@ -12,9 +12,7 @@ from datetime import datetime, timedelta
 logging.basicConfig(level=logging.INFO, format='%(asctime)s - %(name)s - %(levelname)s - %(message)s')
 logger = logging.getLogger(__name__)
 
-TOKEN = os.getenv("BOT_TOKEN")
-if not TOKEN:
-    raise RuntimeError("متغیر محیطی BOT_TOKEN تنظیم نشده است.")
+TOKEN = "8825363360:AAHCRINcNgUS_J6M97lMyW59TyHOza-I0BE"
 bot = telebot.TeleBot(TOKEN, parse_mode="HTML")
 
 UPLOAD_FOLDER = "uploaded_files"
